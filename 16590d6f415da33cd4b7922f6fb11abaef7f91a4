@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1cbcc731_701f14e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19252
+      },
+      "writtenOn": "2026-11-29T16:18:37Z",
+      "side": 1,
+      "message": "charging eta is broken on hiphi just like what happens on my rtwo",
+      "revId": "16590d6f415da33cd4b7922f6fb11abaef7f91a4",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
