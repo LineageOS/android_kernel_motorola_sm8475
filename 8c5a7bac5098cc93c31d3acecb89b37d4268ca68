@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "31162992_561749af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14010
+      },
+      "writtenOn": "2026-12-15T10:42:14Z",
+      "side": 1,
+      "message": "Perhaps the comment about passing NULL instead of filp shall be removed as well, since it is no longer relevant.",
+      "revId": "8c5a7bac5098cc93c31d3acecb89b37d4268ca68",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
